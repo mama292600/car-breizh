@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Car Breizh</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f8ff;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #002b5c;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 span {
+      color: #e30613;
+    }
+
+    section {
+      padding: 30px;
+      text-align: center;
+    }
+
+    button {
+      background-color: #e30613;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1em;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background-color: #c00010;
+    }
+
+    footer {
+      background-color: #eee;
+      text-align: center;
+      padding: 10px;
+      font-size: 0.9em;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CAR <span>BREIZH</span></h1>
+    <p><em>Voyages en Bretagne</em></p>
+  </header>
+
+  <section>
+    <p>Bienvenue sur notre site de transport breton !</p>
+    <button onclick="alert('Réservation bientôt disponible !')">Réserver un trajet</button>
+  </section>
+
+  <footer>
+    &copy; 2025 Car Breizh. Tous droits réservés.
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      console.log("Site Car Breizh chargé avec succès !");
+    });
+  </script>
+</body>
+</html>
